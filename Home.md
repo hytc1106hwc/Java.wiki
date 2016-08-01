@@ -1,1 +1,1 @@
-Welcome to the Java wiki!
+欢迎查看Java项目的介绍!
